@@ -17317,7 +17317,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,eVq3xk4XQW,1.7959,1464.0,1.7959,14.0,0.11776393442622952,4.0,All,All,Shooting,p96,Logan Dorsey
 2025,KAqBk2GJQb,1.2318,1076.0,1.2318,46.0,0.1099003717472119,5.0,All,All,Shooting,p96,Gunnar Studenthofft
 2025,gOMnlNzlqw,1.8405,1629.0,1.8405,12.0,0.10846408839779005,6.0,All,All,Shooting,p96,Luke Hille
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,21.0,0.10311917098445596,7.0,All,All,Shooting,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,21.0,0.10311917098445596,7.0,All,All,Shooting,p96,Stas Korzeniowski
 2025,wvq9jvANQW,1.8693,1759.0,1.8693,10.0,0.10201978396816373,8.0,All,All,Shooting,p96,Markus Anderson
 2025,0Oq6LDjxM6,1.4639,1392.0,1.4639,26.0,0.10095862068965518,9.0,All,All,Shooting,p96,Rodrigo Antonio Neri González
 2025,raMyKAkeqd,1.0969,1045.0,1.0969,61.0,0.10076784688995216,10.0,All,All,Shooting,p96,Jahmarie Nolan
@@ -17335,7 +17335,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,eVq3xk4XQW,1.7959,1464.0,1.7959,9.0,0.11776393442622952,2.0,All,ST,Shooting,p96,Logan Dorsey
 2025,KAqBk2GJQb,1.2318,1076.0,1.2318,23.0,0.1099003717472119,3.0,All,ST,Shooting,p96,Gunnar Studenthofft
 2025,gOMnlNzlqw,1.8405,1629.0,1.8405,7.0,0.10846408839779005,4.0,All,ST,Shooting,p96,Luke Hille
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,11.0,0.10311917098445596,5.0,All,ST,Shooting,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,11.0,0.10311917098445596,5.0,All,ST,Shooting,p96,Stas Korzeniowski
 2025,0Oq6LDjxM6,1.4639,1392.0,1.4639,14.0,0.10095862068965518,6.0,All,ST,Shooting,p96,Rodrigo Antonio Neri González
 2025,raMyKAkeqd,1.0969,1045.0,1.0969,27.0,0.10076784688995216,7.0,All,ST,Shooting,p96,Jahmarie Nolan
 2025,2lqRj7nDqr,1.9898,1918.0,1.9898,1.0,0.09959374348279458,8.0,All,ST,Shooting,p96,Jason Shokalook
@@ -19831,7 +19831,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,aDQ0lp9pQE,0.0462,1316.0,0.0462,10.0,0.003370212765957447,10.0,KPqjwN4Q6v,All,Dribbling,p96,David Vazquez
 2025,4wM4pewlMj,0.5168,1610.0,0.5168,1.0,0.030815403726708077,1.0,KPqjwN4Q6v,ST,Dribbling,p96,Sal Olivas
 2025,eVq3yvnvMW,0.4749,1860.0,0.4749,2.0,0.024510967741935487,2.0,KPqjwN4Q6v,ST,Dribbling,p96,Edward Davis
-2025,xW5pyAVYqg,-0.1743,1544.0,-0.1743,3.0,-0.010837305699481867,3.0,KPqjwN4Q6v,ST,Dribbling,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,-0.1743,1544.0,-0.1743,3.0,-0.010837305699481867,3.0,KPqjwN4Q6v,ST,Dribbling,p96,Stas Korzeniowski
 2025,Oa5w0DPWq1,1.3077,1934.0,1.3077,1.0,0.06491168562564634,1.0,KPqjwN4Q6v,FB,Dribbling,p96,Giovanny Sequera
 2025,NPqxAzdkQ9,0.1312,1344.0,0.1312,2.0,0.009371428571428572,2.0,KPqjwN4Q6v,FB,Dribbling,p96,Jordan Griffin
 2025,7vQ7B9nEqD,0.1082,1830.0,0.1082,3.0,0.005676065573770492,3.0,KPqjwN4Q6v,FB,Dribbling,p96,Isaiah LeFlore
@@ -19847,7 +19847,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,9YqdoEb75v,-0.5771,2796.0,-0.5771,3.0,-0.01981459227467811,3.0,KPqjwN4Q6v,CM,Dribbling,p96,Nicholas Pariano
 2025,aDQ0lp9pQE,0.5944,1316.0,0.5944,2.0,0.04336048632218845,1.0,KPqjwN4Q6v,All,Fouling,p96,David Vazquez
 2025,wvq9jvANQW,0.6677,1759.0,0.6677,1.0,0.03644070494599204,2.0,KPqjwN4Q6v,All,Fouling,p96,Markus Anderson
-2025,xW5pyAVYqg,0.4499,1544.0,0.4499,3.0,0.027973056994818654,3.0,KPqjwN4Q6v,All,Fouling,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.4499,1544.0,0.4499,3.0,0.027973056994818654,3.0,KPqjwN4Q6v,All,Fouling,p96,Stas Korzeniowski
 2025,gOMnYwGJQw,0.2753,1617.0,0.2753,4.0,0.0163443413729128,4.0,KPqjwN4Q6v,All,Fouling,p96,Kellan LeBlanc
 2025,4wM4pewlMj,0.1186,1610.0,0.1186,5.0,0.007071801242236025,5.0,KPqjwN4Q6v,All,Fouling,p96,Sal Olivas
 2025,jYQJgEJdMG,0.0592,1032.0,0.0592,8.0,0.005506976744186046,6.0,KPqjwN4Q6v,All,Fouling,p96,Cavan Sullivan
@@ -19855,7 +19855,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,xW5pw0L6Mg,0.0555,1714.0,0.0555,9.0,0.0031085180863477248,8.0,KPqjwN4Q6v,All,Fouling,p96,Christopher Olney Jr.
 2025,9YqdoEb75v,0.061,2796.0,0.061,7.0,0.002094420600858369,9.0,KPqjwN4Q6v,All,Fouling,p96,Nicholas Pariano
 2025,NPqxAzdkQ9,-0.0074,1344.0,-0.0074,10.0,-0.0005285714285714286,10.0,KPqjwN4Q6v,All,Fouling,p96,Jordan Griffin
-2025,xW5pyAVYqg,0.4499,1544.0,0.4499,1.0,0.027973056994818654,1.0,KPqjwN4Q6v,ST,Fouling,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.4499,1544.0,0.4499,1.0,0.027973056994818654,1.0,KPqjwN4Q6v,ST,Fouling,p96,Stas Korzeniowski
 2025,4wM4pewlMj,0.1186,1610.0,0.1186,2.0,0.007071801242236025,2.0,KPqjwN4Q6v,ST,Fouling,p96,Sal Olivas
 2025,eVq3yvnvMW,0.0711,1860.0,0.0711,3.0,0.0036696774193548387,3.0,KPqjwN4Q6v,ST,Fouling,p96,Edward Davis
 2025,NPqxAzdkQ9,-0.0074,1344.0,-0.0074,1.0,-0.0005285714285714286,1.0,KPqjwN4Q6v,FB,Fouling,p96,Jordan Griffin
@@ -19882,7 +19882,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,eVq3yvnvMW,1.0392,1860.0,1.0392,7.0,0.053636129032258055,9.0,KPqjwN4Q6v,All,Interrupting,p96,Edward Davis
 2025,NPqxAzdkQ9,0.7499,1344.0,0.7499,9.0,0.05356428571428571,10.0,KPqjwN4Q6v,All,Interrupting,p96,Jordan Griffin
 2025,eVq3yvnvMW,1.0392,1860.0,1.0392,1.0,0.053636129032258055,1.0,KPqjwN4Q6v,ST,Interrupting,p96,Edward Davis
-2025,xW5pyAVYqg,0.6655,1544.0,0.6655,2.0,0.04137823834196891,2.0,KPqjwN4Q6v,ST,Interrupting,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.6655,1544.0,0.6655,2.0,0.04137823834196891,2.0,KPqjwN4Q6v,ST,Interrupting,p96,Stas Korzeniowski
 2025,4wM4pewlMj,0.2416,1610.0,0.2416,3.0,0.014405962732919254,3.0,KPqjwN4Q6v,ST,Interrupting,p96,Sal Olivas
 2025,7vQ7B9nEqD,1.3752,1830.0,1.3752,1.0,0.0721416393442623,1.0,KPqjwN4Q6v,FB,Interrupting,p96,Isaiah LeFlore
 2025,2lqR7AmWQr,0.569,872.0,0.569,4.0,0.06264220183486238,2.0,KPqjwN4Q6v,FB,Interrupting,p96,Gavin Wetzel
@@ -19908,7 +19908,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,2lqR7AmWQr,0.5418,872.0,0.5418,10.0,0.059647706422018346,9.0,KPqjwN4Q6v,All,Passing,p96,Gavin Wetzel
 2025,a35rBgow5L,1.2225,2040.0,1.2225,7.0,0.05752941176470588,10.0,KPqjwN4Q6v,All,Passing,p96,Neil Pierre
 2025,eVq3yvnvMW,-0.7537,1860.0,-0.7537,1.0,-0.03890064516129032,1.0,KPqjwN4Q6v,ST,Passing,p96,Edward Davis
-2025,xW5pyAVYqg,-0.7742,1544.0,-0.7742,2.0,-0.04813678756476684,2.0,KPqjwN4Q6v,ST,Passing,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,-0.7742,1544.0,-0.7742,2.0,-0.04813678756476684,2.0,KPqjwN4Q6v,ST,Passing,p96,Stas Korzeniowski
 2025,4wM4pewlMj,-1.2775,1610.0,-1.2775,3.0,-0.07617391304347827,3.0,KPqjwN4Q6v,ST,Passing,p96,Sal Olivas
 2025,7vQ7B9nEqD,1.6583,1830.0,1.6583,1.0,0.08699278688524589,1.0,KPqjwN4Q6v,FB,Passing,p96,Isaiah LeFlore
 2025,NPqxAzdkQ9,0.9661,1344.0,0.9661,3.0,0.06900714285714285,2.0,KPqjwN4Q6v,FB,Passing,p96,Jordan Griffin
@@ -19926,7 +19926,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,KXMe39a6q6,0.4237,896.0,0.4237,1.0,0.045396428571428574,1.0,KPqjwN4Q6v,GK,Passing,p96,Andrew Rick
 2025,OlMlelGP5L,0.2589,893.0,0.2589,2.0,0.027832474804031358,2.0,KPqjwN4Q6v,GK,Passing,p96,Pierce Holbrook
 2025,4wM4pewlMj,5.4613,1610.0,5.4613,1.0,0.3256427329192546,1.0,KPqjwN4Q6v,All,Receiving,p96,Sal Olivas
-2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,All,Receiving,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,All,Receiving,p96,Stas Korzeniowski
 2025,eVq3yvnvMW,4.3602,1860.0,4.3602,2.0,0.2250425806451613,3.0,KPqjwN4Q6v,All,Receiving,p96,Edward Davis
 2025,wvq9jvANQW,2.875,1759.0,2.875,4.0,0.15690733371233656,4.0,KPqjwN4Q6v,All,Receiving,p96,Markus Anderson
 2025,jYQJgEJdMG,1.3202,1032.0,1.3202,6.0,0.1228093023255814,5.0,KPqjwN4Q6v,All,Receiving,p96,Cavan Sullivan
@@ -19936,7 +19936,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,aDQ0lp9pQE,0.4723,1316.0,0.4723,13.0,0.03445349544072948,9.0,KPqjwN4Q6v,All,Receiving,p96,David Vazquez
 2025,a35rRoOb5L,0.5028,1419.0,0.5028,12.0,0.03401606765327696,10.0,KPqjwN4Q6v,All,Receiving,p96,Óscar Benítez
 2025,4wM4pewlMj,5.4613,1610.0,5.4613,1.0,0.3256427329192546,1.0,KPqjwN4Q6v,ST,Receiving,p96,Sal Olivas
-2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,ST,Receiving,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,ST,Receiving,p96,Stas Korzeniowski
 2025,eVq3yvnvMW,4.3602,1860.0,4.3602,2.0,0.2250425806451613,3.0,KPqjwN4Q6v,ST,Receiving,p96,Edward Davis
 2025,Oa5w0DPWq1,0.5178,1934.0,0.5178,1.0,0.02570258531540848,1.0,KPqjwN4Q6v,FB,Receiving,p96,Giovanny Sequera
 2025,7vQ7B9nEqD,0.2669,1830.0,0.2669,2.0,0.014001311475409837,2.0,KPqjwN4Q6v,FB,Receiving,p96,Isaiah LeFlore
@@ -19951,7 +19951,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,aDQ0lp9pQE,0.4723,1316.0,0.4723,3.0,0.03445349544072948,1.0,KPqjwN4Q6v,CM,Receiving,p96,David Vazquez
 2025,a35rRoOb5L,0.5028,1419.0,0.5028,2.0,0.03401606765327696,2.0,KPqjwN4Q6v,CM,Receiving,p96,Óscar Benítez
 2025,9YqdoEb75v,0.8542,2796.0,0.8542,1.0,0.029328755364806863,3.0,KPqjwN4Q6v,CM,Receiving,p96,Nicholas Pariano
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,3.0,0.10311917098445596,1.0,KPqjwN4Q6v,All,Shooting,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,3.0,0.10311917098445596,1.0,KPqjwN4Q6v,All,Shooting,p96,Stas Korzeniowski
 2025,wvq9jvANQW,1.8693,1759.0,1.8693,1.0,0.10201978396816373,2.0,KPqjwN4Q6v,All,Shooting,p96,Markus Anderson
 2025,jYQJgEJdMG,1.0736,1032.0,1.0736,6.0,0.09986976744186048,3.0,KPqjwN4Q6v,All,Shooting,p96,Cavan Sullivan
 2025,4wM4pewlMj,1.6136,1610.0,1.6136,4.0,0.09621465838509316,4.0,KPqjwN4Q6v,All,Shooting,p96,Sal Olivas
@@ -19961,7 +19961,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,xW5pw0L6Mg,0.6369,1714.0,0.6369,9.0,0.03567234539089848,8.0,KPqjwN4Q6v,All,Shooting,p96,Christopher Olney Jr.
 2025,a35rBgow5L,0.6896,2040.0,0.6896,8.0,0.032451764705882354,9.0,KPqjwN4Q6v,All,Shooting,p96,Neil Pierre
 2025,9YqdoEb75v,0.7696,2796.0,0.7696,7.0,0.026424034334763945,10.0,KPqjwN4Q6v,All,Shooting,p96,Nicholas Pariano
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,2.0,0.10311917098445596,1.0,KPqjwN4Q6v,ST,Shooting,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,2.0,0.10311917098445596,1.0,KPqjwN4Q6v,ST,Shooting,p96,Stas Korzeniowski
 2025,4wM4pewlMj,1.6136,1610.0,1.6136,3.0,0.09621465838509316,2.0,KPqjwN4Q6v,ST,Shooting,p96,Sal Olivas
 2025,eVq3yvnvMW,1.8491,1860.0,1.8491,1.0,0.09543741935483871,3.0,KPqjwN4Q6v,ST,Shooting,p96,Edward Davis
 2025,Oa5w0DPWq1,0.4879,1934.0,0.4879,1.0,0.024218407445708377,1.0,KPqjwN4Q6v,FB,Shooting,p96,Giovanny Sequera
@@ -19999,7 +19999,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,OlMlelGP5L,0.0359,893.0,0.0359,2.0,0.003859350503919373,2.0,KPqjwN4Q6v,GK,Sweeping,p96,Pierce Holbrook
 2025,4wM4pewlMj,6.6743999999999994,1610.0,6.6743999999999994,2.0,0.3979766459627329,1.0,KPqjwN4Q6v,ST,All,p96,Sal Olivas
 2025,eVq3yvnvMW,7.040799999999999,1860.0,7.040799999999999,1.0,0.36339612903225804,2.0,KPqjwN4Q6v,ST,All,p96,Edward Davis
-2025,xW5pyAVYqg,5.583,1544.0,5.583,3.0,0.34712953367875654,3.0,KPqjwN4Q6v,ST,All,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,5.583,1544.0,5.583,3.0,0.34712953367875654,3.0,KPqjwN4Q6v,ST,All,p96,Stas Korzeniowski
 2025,Oa5w0DPWq1,4.5145,1934.0,4.5145,1.0,0.22409100310237848,1.0,KPqjwN4Q6v,FB,All,p96,Giovanny Sequera
 2025,7vQ7B9nEqD,3.5956,1830.0,3.5956,2.0,0.1886216393442623,2.0,KPqjwN4Q6v,FB,All,p96,Isaiah LeFlore
 2025,NPqxAzdkQ9,2.2372,1344.0,2.2372,3.0,0.15980000000000003,3.0,KPqjwN4Q6v,FB,All,p96,Jordan Griffin
@@ -20019,7 +20019,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,wvq9jvANQW,8.0105,1759.0,8.0105,1.0,0.4371847640704946,2.0,KPqjwN4Q6v,All,All,p96,Markus Anderson
 2025,4wM4pewlMj,6.6743999999999994,1610.0,6.6743999999999994,3.0,0.3979766459627329,3.0,KPqjwN4Q6v,All,All,p96,Sal Olivas
 2025,eVq3yvnvMW,7.040799999999999,1860.0,7.040799999999999,2.0,0.36339612903225804,4.0,KPqjwN4Q6v,All,All,p96,Edward Davis
-2025,xW5pyAVYqg,5.583,1544.0,5.583,5.0,0.34712953367875654,5.0,KPqjwN4Q6v,All,All,p96,Stas Kornzeniowski
+2025,xW5pyAVYqg,5.583,1544.0,5.583,5.0,0.34712953367875654,5.0,KPqjwN4Q6v,All,All,p96,Stas Korzeniowski
 2025,aDQ0lp9pQE,4.3423,1316.0,4.3423,10.0,0.31676352583586626,6.0,KPqjwN4Q6v,All,All,p96,David Vazquez
 2025,a35rBgow5L,5.1164000000000005,2040.0,5.1164000000000005,6.0,0.24077176470588238,7.0,KPqjwN4Q6v,All,All,p96,Neil Pierre
 2025,xW5pw0L6Mg,4.2044,1714.0,4.2044,11.0,0.23548564760793464,8.0,KPqjwN4Q6v,All,All,p96,Christopher Olney Jr.
@@ -23107,7 +23107,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,Xj5YjNbaqb,12.6231,2414.0,12.6231,1.0,0.501995691797846,4.0,All,ST,All,p96,Alex Krehl
 2026,KAqBN8eXqb,9.0535,1806.0,9.0535,7.0,0.48124916943521595,5.0,All,ST,All,p96,Mark Bronnik
 2026,NPqxA1oZQ9,10.2007,2226.0,10.2007,4.0,0.439922371967655,6.0,All,ST,All,p96,Arif Kovac
-2026,xW5pyAVYqg,3.3967,769.0,3.3967,38.0,0.4240353706111834,7.0,All,ST,All,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,3.3967,769.0,3.3967,38.0,0.4240353706111834,7.0,All,ST,All,p96,Stas Korzeniowski
 2026,jYQJg3nEMG,6.6644,1533.0,6.6644,9.0,0.4173401174168297,8.0,All,ST,All,p96,Palmer Ault
 2026,2lqRloPAMr,4.1418,966.0,4.1418,32.0,0.41160745341614907,9.0,All,ST,All,p96,Laurie Goddard
 2026,315V1oNGM9,10.977899999999998,2765.0,10.977899999999998,3.0,0.38114951175406864,10.0,All,ST,All,p96,Edouard Nys
@@ -23192,7 +23192,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,p6qbgklBQ0,0.2939,1585.0,0.2939,10.0,0.017800883280757095,9.0,All,DM,Dribbling,p96,Gabriel Arnold
 2026,vzqoJRKB5a,0.2086,1227.0,0.2086,12.0,0.01632078239608802,10.0,All,DM,Dribbling,p96,Dylan Judelson
 2026,jYQJg3nEMG,2.0457,1533.0,2.0457,2.0,0.12810645792563602,1.0,All,ST,Dribbling,p96,Palmer Ault
-2026,xW5pyAVYqg,0.8747,769.0,0.8747,14.0,0.10919531859557868,2.0,All,ST,Dribbling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.8747,769.0,0.8747,14.0,0.10919531859557868,2.0,All,ST,Dribbling,p96,Stas Korzeniowski
 2026,kRQawPbO5K,1.2029,1219.0,1.2029,10.0,0.09473207547169812,3.0,All,ST,Dribbling,p96,Nicholas Simmonds
 2026,7VqG3gpzqv,2.1777,2267.0,2.1777,1.0,0.09221843846493165,4.0,All,ST,Dribbling,p96,Barnabas Tanyi
 2026,raMyob1lqd,1.9227,2120.0,1.9227,3.0,0.0870656603773585,5.0,All,ST,Dribbling,p96,Sydney Wathuta
@@ -23278,7 +23278,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,xW5pYyddqg,0.5018,1284.0,0.5018,6.0,0.037517757009345794,5.0,All,ST,Fouling,p96,Lineker Rodrigues
 2026,eVq3ejEvMW,0.2938,780.0,0.2938,14.0,0.03616,6.0,All,ST,Fouling,p96,Seymour Reid
 2026,Xj5YjNbaqb,0.7555,2414.0,0.7555,2.0,0.030044739022369506,7.0,All,ST,Fouling,p96,Alex Krehl
-2026,xW5pyAVYqg,0.2272,769.0,0.2272,18.0,0.028363068920676204,8.0,All,ST,Fouling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.2272,769.0,0.2272,18.0,0.028363068920676204,8.0,All,ST,Fouling,p96,Stas Korzeniowski
 2026,kRQaWymL5K,0.2248,885.0,0.2248,19.0,0.024385084745762713,9.0,All,ST,Fouling,p96,Van Parker
 2026,gpMOLj2r5z,0.2193,866.0,0.2193,20.0,0.024310392609699766,10.0,All,ST,Fouling,p96,Nicklaus Sullivan
 2026,9vQ246AL5K,0.6411,1948.0,0.6411,1.0,0.03159425051334702,1.0,All,FB,Fouling,p96,Charles Ondo
@@ -23582,7 +23582,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,gpMOeRl1qz,1.5739,1863.0,1.5739,4.0,0.08110273752012882,9.0,All,AM,Receiving,p96,Edson Carli
 2026,KAqBvnrAqb,0.6733,861.0,0.6733,11.0,0.07507177700348432,10.0,All,AM,Receiving,p96,Corey Lundeen
 2026,KXMe39l1q6,2.1475,1161.0,2.1475,10.0,0.17757105943152454,1.0,All,All,Shooting,p96,Zachary Zengue
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,76.0,0.12313966189856958,2.0,All,All,Shooting,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,76.0,0.12313966189856958,2.0,All,All,Shooting,p96,Stas Korzeniowski
 2026,7VqG3gpzqv,2.726,2267.0,2.726,3.0,0.11543714159682401,3.0,All,All,Shooting,p96,Barnabas Tanyi
 2026,7VqGZJPj5v,1.1717,1020.0,1.1717,55.0,0.11027764705882352,4.0,All,All,Shooting,p96,Christian Gallagher
 2026,EGMPROvAqa,2.0696,1802.0,2.0696,12.0,0.11025615982241954,5.0,All,All,Shooting,p96,Alisa Randell
@@ -23601,7 +23601,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,KAqBRkV7qb,0.8235,2242.0,0.8235,3.0,0.03526137377341659,8.0,All,DM,Shooting,p96,Carson Rassak
 2026,odMX7m8rQY,0.7502,2107.0,0.7502,4.0,0.03418092074038918,9.0,All,DM,Shooting,p96,Richard Fleming III
 2026,vzqoJyBp5a,0.3362,954.0,0.3362,19.0,0.0338314465408805,10.0,All,DM,Shooting,p96,Carter Derksen
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,32.0,0.12313966189856958,1.0,All,ST,Shooting,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,32.0,0.12313966189856958,1.0,All,ST,Shooting,p96,Stas Korzeniowski
 2026,7VqG3gpzqv,2.726,2267.0,2.726,2.0,0.11543714159682401,2.0,All,ST,Shooting,p96,Barnabas Tanyi
 2026,7VqGZJPj5v,1.1717,1020.0,1.1717,24.0,0.11027764705882352,3.0,All,ST,Shooting,p96,Christian Gallagher
 2026,NPqxA1oZQ9,2.5314,2226.0,2.5314,4.0,0.10917088948787063,4.0,All,ST,Shooting,p96,Arif Kovac
@@ -26096,7 +26096,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,ljqENrnVQx,3.6961000000000004,2034.0,3.6961000000000004,5.0,0.17444719764011798,8.0,0Oq6Yad56D,All,All,p96,Isaac Heffess
 2026,NPqxoPxx59,1.8956,1073.0,1.8956,12.0,0.16959701770736252,9.0,0Oq6Yad56D,All,All,p96,Gianmarco Di Noto
 2026,e7MzJWAPMr,1.7513,1426.0,1.7513,14.0,0.11789957924263675,10.0,0Oq6Yad56D,All,All,p96,Tristan Brown
-2026,xW5pyAVYqg,0.8747,769.0,0.8747,2.0,0.10919531859557868,1.0,KPqjwN4Q6v,All,Dribbling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.8747,769.0,0.8747,2.0,0.10919531859557868,1.0,KPqjwN4Q6v,All,Dribbling,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,0.7124,1034.0,0.7124,3.0,0.06614158607350097,2.0,KPqjwN4Q6v,All,Dribbling,p96,Edward Davis
 2026,gOMnYwGJQw,0.9281,2083.0,0.9281,1.0,0.04277369179068651,3.0,KPqjwN4Q6v,All,Dribbling,p96,Kellan LeBlanc
 2026,Oa5w0DPWq1,0.4472,1825.0,0.4472,4.0,0.02352394520547945,4.0,KPqjwN4Q6v,All,Dribbling,p96,Giovanny Sequera
@@ -26106,7 +26106,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,NPqxAzdkQ9,0.0852,2195.0,0.0852,7.0,0.00372628701594533,8.0,KPqjwN4Q6v,All,Dribbling,p96,Jordan Griffin
 2026,a35rRoOb5L,-0.0033,2077.0,-0.0033,9.0,-0.00015252768415984592,9.0,KPqjwN4Q6v,All,Dribbling,p96,Óscar Benítez
 2026,9vQ2N4m1QK,-0.0504,2218.0,-0.0504,10.0,-0.002181424706943192,10.0,KPqjwN4Q6v,All,Dribbling,p96,Rafael Uzcátegui
-2026,xW5pyAVYqg,0.8747,769.0,0.8747,1.0,0.10919531859557868,1.0,KPqjwN4Q6v,ST,Dribbling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.8747,769.0,0.8747,1.0,0.10919531859557868,1.0,KPqjwN4Q6v,ST,Dribbling,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,0.7124,1034.0,0.7124,2.0,0.06614158607350097,2.0,KPqjwN4Q6v,ST,Dribbling,p96,Edward Davis
 2026,4wM4pewlMj,0.1642,799.0,0.1642,4.0,0.019728660826032543,3.0,KPqjwN4Q6v,ST,Dribbling,p96,Sal Olivas
 2026,OlMlkkvPQL,0.2123,1528.0,0.2123,3.0,0.013338219895287958,4.0,KPqjwN4Q6v,ST,Dribbling,p96,Malik Jakupovic
@@ -26121,7 +26121,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,a35rRoOb5L,-0.0033,2077.0,-0.0033,1.0,-0.00015252768415984592,1.0,KPqjwN4Q6v,CM,Dribbling,p96,Óscar Benítez
 2026,wvq9BBz7QW,-0.1021,1014.0,-0.1021,2.0,-0.009666272189349113,2.0,KPqjwN4Q6v,CM,Dribbling,p96,Isaiah Mendoza
 2026,7VqG3AEeqv,-0.3222,2270.0,-0.3222,3.0,-0.013626079295154183,3.0,KPqjwN4Q6v,CM,Dribbling,p96,Matheus De Paula
-2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,All,Fouling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,All,Fouling,p96,Stas Korzeniowski
 2026,Oa5w0DPWq1,0.1919,1825.0,0.1919,2.0,0.010094465753424658,2.0,KPqjwN4Q6v,All,Fouling,p96,Giovanny Sequera
 2026,4wM4pewlMj,0.0824,799.0,0.0824,4.0,0.009900375469336671,3.0,KPqjwN4Q6v,All,Fouling,p96,Sal Olivas
 2026,gOMnYwGJQw,0.1288,2083.0,0.1288,3.0,0.005936053768602976,4.0,KPqjwN4Q6v,All,Fouling,p96,Kellan LeBlanc
@@ -26131,7 +26131,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,XVqKbr3K50,0.0178,864.0,0.0178,8.0,0.001977777777777778,8.0,KPqjwN4Q6v,All,Fouling,p96,Theo Reed
 2026,OlMlkkvPQL,0.0064,1528.0,0.0064,9.0,0.0004020942408376964,9.0,KPqjwN4Q6v,All,Fouling,p96,Malik Jakupovic
 2026,7VqG3AEeqv,-0.0819,2270.0,-0.0819,11.0,-0.0034636123348017623,10.0,KPqjwN4Q6v,All,Fouling,p96,Matheus De Paula
-2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,ST,Fouling,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,ST,Fouling,p96,Stas Korzeniowski
 2026,4wM4pewlMj,0.0824,799.0,0.0824,2.0,0.009900375469336671,2.0,KPqjwN4Q6v,ST,Fouling,p96,Sal Olivas
 2026,eVq3yvnvMW,0.0325,1034.0,0.0325,3.0,0.0030174081237911024,3.0,KPqjwN4Q6v,ST,Fouling,p96,Edward Davis
 2026,XVqKbr3K50,0.0178,864.0,0.0178,4.0,0.001977777777777778,4.0,KPqjwN4Q6v,ST,Fouling,p96,Theo Reed
@@ -26159,7 +26159,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,OlMlkkvPQL,0.8992,1528.0,0.8992,1.0,0.05649424083769634,1.0,KPqjwN4Q6v,ST,Interrupting,p96,Malik Jakupovic
 2026,eVq3yvnvMW,0.3305,1034.0,0.3305,2.0,0.030684719535783368,2.0,KPqjwN4Q6v,ST,Interrupting,p96,Edward Davis
 2026,XVqKbr3K50,0.261,864.0,0.261,3.0,0.029,3.0,KPqjwN4Q6v,ST,Interrupting,p96,Theo Reed
-2026,xW5pyAVYqg,0.1975,769.0,0.1975,4.0,0.024655396618985696,4.0,KPqjwN4Q6v,ST,Interrupting,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.1975,769.0,0.1975,4.0,0.024655396618985696,4.0,KPqjwN4Q6v,ST,Interrupting,p96,Stas Korzeniowski
 2026,4wM4pewlMj,0.1015,799.0,0.1015,5.0,0.012195244055068836,5.0,KPqjwN4Q6v,ST,Interrupting,p96,Sal Olivas
 2026,Oa5w0DPWq1,0.7869,1825.0,0.7869,1.0,0.04139309589041096,1.0,KPqjwN4Q6v,FB,Interrupting,p96,Giovanny Sequera
 2026,NPqxAzdkQ9,0.6396,2195.0,0.6396,2.0,0.027973394077448744,2.0,KPqjwN4Q6v,FB,Interrupting,p96,Jordan Griffin
@@ -26183,7 +26183,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,wvq9BBz7QW,-0.1909,1014.0,-0.1909,10.0,-0.01807337278106509,10.0,KPqjwN4Q6v,All,Passing,p96,Isaiah Mendoza
 2026,eVq3yvnvMW,-0.4019,1034.0,-0.4019,2.0,-0.0373137330754352,1.0,KPqjwN4Q6v,ST,Passing,p96,Edward Davis
 2026,OlMlkkvPQL,-0.7055,1528.0,-0.7055,5.0,-0.04432460732984294,2.0,KPqjwN4Q6v,ST,Passing,p96,Malik Jakupovic
-2026,xW5pyAVYqg,-0.397,769.0,-0.397,1.0,-0.049560468140442134,3.0,KPqjwN4Q6v,ST,Passing,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,-0.397,769.0,-0.397,1.0,-0.049560468140442134,3.0,KPqjwN4Q6v,ST,Passing,p96,Stas Korzeniowski
 2026,4wM4pewlMj,-0.488,799.0,-0.488,3.0,-0.05863329161451815,4.0,KPqjwN4Q6v,ST,Passing,p96,Sal Olivas
 2026,XVqKbr3K50,-0.6289,864.0,-0.6289,4.0,-0.06987777777777777,5.0,KPqjwN4Q6v,ST,Passing,p96,Theo Reed
 2026,NPqxAzdkQ9,0.4565,2195.0,0.4565,1.0,0.019965375854214124,1.0,KPqjwN4Q6v,FB,Passing,p96,Jordan Griffin
@@ -26198,7 +26198,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,wvq9BBz7QW,-0.1909,1014.0,-0.1909,3.0,-0.01807337278106509,3.0,KPqjwN4Q6v,CM,Passing,p96,Isaiah Mendoza
 2026,OlMlelGP5L,0.8758,1628.0,0.8758,1.0,0.05164422604422605,1.0,KPqjwN4Q6v,GK,Passing,p96,Pierce Holbrook
 2026,XVqKbr3K50,1.9815,864.0,1.9815,1.0,0.22016666666666665,1.0,KPqjwN4Q6v,All,Receiving,p96,Theo Reed
-2026,xW5pyAVYqg,1.5079,769.0,1.5079,4.0,0.18824239271781534,2.0,KPqjwN4Q6v,All,Receiving,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,1.5079,769.0,1.5079,4.0,0.18824239271781534,2.0,KPqjwN4Q6v,All,Receiving,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,1.4964,1034.0,1.4964,5.0,0.13893075435203095,3.0,KPqjwN4Q6v,All,Receiving,p96,Edward Davis
 2026,OlMlkkvPQL,1.7357,1528.0,1.7357,2.0,0.10904921465968588,4.0,KPqjwN4Q6v,All,Receiving,p96,Malik Jakupovic
 2026,4wM4pewlMj,0.8177,799.0,0.8177,7.0,0.0982468085106383,5.0,KPqjwN4Q6v,All,Receiving,p96,Sal Olivas
@@ -26208,7 +26208,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,a35rRoOb5L,0.5864,2077.0,0.5864,9.0,0.02710370727010111,9.0,KPqjwN4Q6v,All,Receiving,p96,Óscar Benítez
 2026,7VqG3AEeqv,0.4451,2270.0,0.4451,10.0,0.018823612334801763,10.0,KPqjwN4Q6v,All,Receiving,p96,Matheus De Paula
 2026,XVqKbr3K50,1.9815,864.0,1.9815,1.0,0.22016666666666665,1.0,KPqjwN4Q6v,ST,Receiving,p96,Theo Reed
-2026,xW5pyAVYqg,1.5079,769.0,1.5079,3.0,0.18824239271781534,2.0,KPqjwN4Q6v,ST,Receiving,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,1.5079,769.0,1.5079,3.0,0.18824239271781534,2.0,KPqjwN4Q6v,ST,Receiving,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,1.4964,1034.0,1.4964,4.0,0.13893075435203095,3.0,KPqjwN4Q6v,ST,Receiving,p96,Edward Davis
 2026,OlMlkkvPQL,1.7357,1528.0,1.7357,2.0,0.10904921465968588,4.0,KPqjwN4Q6v,ST,Receiving,p96,Malik Jakupovic
 2026,4wM4pewlMj,0.8177,799.0,0.8177,5.0,0.0982468085106383,5.0,KPqjwN4Q6v,ST,Receiving,p96,Sal Olivas
@@ -26222,7 +26222,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,a35rRoOb5L,0.5864,2077.0,0.5864,1.0,0.02710370727010111,1.0,KPqjwN4Q6v,CM,Receiving,p96,Óscar Benítez
 2026,7VqG3AEeqv,0.4451,2270.0,0.4451,2.0,0.018823612334801763,2.0,KPqjwN4Q6v,CM,Receiving,p96,Matheus De Paula
 2026,wvq9BBz7QW,0.0461,1014.0,0.0461,3.0,0.004364497041420118,3.0,KPqjwN4Q6v,CM,Receiving,p96,Isaiah Mendoza
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,3.0,0.12313966189856958,1.0,KPqjwN4Q6v,All,Shooting,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,3.0,0.12313966189856958,1.0,KPqjwN4Q6v,All,Shooting,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,1.0154,1034.0,1.0154,2.0,0.09427311411992263,2.0,KPqjwN4Q6v,All,Shooting,p96,Edward Davis
 2026,XVqKbr3K50,0.7952,864.0,0.7952,5.0,0.08835555555555556,3.0,KPqjwN4Q6v,All,Shooting,p96,Theo Reed
 2026,OlMlkkvPQL,0.8708,1528.0,0.8708,4.0,0.05470994764397906,4.0,KPqjwN4Q6v,All,Shooting,p96,Malik Jakupovic
@@ -26232,7 +26232,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,7VqG3AEeqv,0.3129,2270.0,0.3129,6.0,0.013232775330396476,8.0,KPqjwN4Q6v,All,Shooting,p96,Matheus De Paula
 2026,9vQ2N4m1QK,0.2486,2218.0,0.2486,9.0,0.010759963931469793,9.0,KPqjwN4Q6v,All,Shooting,p96,Rafael Uzcátegui
 2026,Oa5w0DPWq1,0.1988,1825.0,0.1988,10.0,0.010457424657534247,10.0,KPqjwN4Q6v,All,Shooting,p96,Giovanny Sequera
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,2.0,0.12313966189856958,1.0,KPqjwN4Q6v,ST,Shooting,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,2.0,0.12313966189856958,1.0,KPqjwN4Q6v,ST,Shooting,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,1.0154,1034.0,1.0154,1.0,0.09427311411992263,2.0,KPqjwN4Q6v,ST,Shooting,p96,Edward Davis
 2026,XVqKbr3K50,0.7952,864.0,0.7952,4.0,0.08835555555555556,3.0,KPqjwN4Q6v,ST,Shooting,p96,Theo Reed
 2026,OlMlkkvPQL,0.8708,1528.0,0.8708,3.0,0.05470994764397906,4.0,KPqjwN4Q6v,ST,Shooting,p96,Malik Jakupovic
@@ -26257,7 +26257,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,OlMlelGP5L,3.9407,1628.0,3.9407,1.0,0.23237542997542998,1.0,KPqjwN4Q6v,GK,Shotstopping,p96,Pierce Holbrook
 2026,OlMlelGP5L,-0.5965,1628.0,-0.5965,1.0,-0.035174447174447177,1.0,KPqjwN4Q6v,All,Sweeping,p96,Pierce Holbrook
 2026,OlMlelGP5L,-0.5965,1628.0,-0.5965,1.0,-0.035174447174447177,1.0,KPqjwN4Q6v,GK,Sweeping,p96,Pierce Holbrook
-2026,xW5pyAVYqg,3.3967,769.0,3.3967,1.0,0.4240353706111834,1.0,KPqjwN4Q6v,ST,All,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,3.3967,769.0,3.3967,1.0,0.4240353706111834,1.0,KPqjwN4Q6v,ST,All,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,3.1853000000000002,1034.0,3.1853000000000002,2.0,0.29573384912959383,2.0,KPqjwN4Q6v,ST,All,p96,Edward Davis
 2026,XVqKbr3K50,2.0667,864.0,2.0667,4.0,0.22963333333333333,3.0,KPqjwN4Q6v,ST,All,p96,Theo Reed
 2026,OlMlkkvPQL,3.0189,1528.0,3.0189,3.0,0.18966910994764397,4.0,KPqjwN4Q6v,ST,All,p96,Malik Jakupovic
@@ -26273,7 +26273,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,7VqG3AEeqv,2.1519,2270.0,2.1519,1.0,0.09100546255506609,2.0,KPqjwN4Q6v,CM,All,p96,Matheus De Paula
 2026,wvq9BBz7QW,0.6409000000000001,1014.0,0.6409000000000001,3.0,0.06067692307692309,3.0,KPqjwN4Q6v,CM,All,p96,Isaiah Mendoza
 2026,OlMlelGP5L,4.2592,1628.0,4.2592,1.0,0.25115675675675675,1.0,KPqjwN4Q6v,GK,All,p96,Pierce Holbrook
-2026,xW5pyAVYqg,3.3967,769.0,3.3967,3.0,0.4240353706111834,1.0,KPqjwN4Q6v,All,All,p96,Stas Kornzeniowski
+2026,xW5pyAVYqg,3.3967,769.0,3.3967,3.0,0.4240353706111834,1.0,KPqjwN4Q6v,All,All,p96,Stas Korzeniowski
 2026,eVq3yvnvMW,3.1853000000000002,1034.0,3.1853000000000002,4.0,0.29573384912959383,2.0,KPqjwN4Q6v,All,All,p96,Edward Davis
 2026,XVqKbr3K50,2.0667,864.0,2.0667,9.0,0.22963333333333333,3.0,KPqjwN4Q6v,All,All,p96,Theo Reed
 2026,OlMlkkvPQL,3.0189,1528.0,3.0189,5.0,0.18966910994764397,4.0,KPqjwN4Q6v,All,All,p96,Malik Jakupovic
@@ -46549,7 +46549,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,zeQZX6bK5K,0.5191,945.0,0.5191,5.0,0.052733968253968255,3.0,All,ST,Fouling,total,Roald Mitchell
 2025,NPqxKnY859,0.4728,2093.0,0.4728,6.0,0.021686000955566175,14.0,All,ST,Fouling,total,Nonso Adimabua
 2025,EGMPYRXV5a,0.4632,1570.0,0.4632,7.0,0.028323057324840764,10.0,All,ST,Fouling,total,Musu
-2025,xW5pyAVYqg,0.4499,1544.0,0.4499,8.0,0.027973056994818654,11.0,All,ST,Fouling,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.4499,1544.0,0.4499,8.0,0.027973056994818654,11.0,All,ST,Fouling,total,Stas Korzeniowski
 2025,eVq3rgEV5W,0.4136,2310.0,0.4136,9.0,0.01718857142857143,20.0,All,ST,Fouling,total,Dylan Sing
 2025,9z5kbwEdMA,0.3849,2090.0,0.3849,10.0,0.017679617224880383,19.0,All,ST,Fouling,total,Nelson Pierre
 2025,N6MmGzLWqE,0.9602,1812.0,0.9602,1.0,0.05087152317880795,1.0,All,FB,Fouling,total,Nathaniel Edwards
@@ -49372,7 +49372,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,aDQ0lp9pQE,0.0462,1316.0,0.0462,10.0,0.003370212765957447,10.0,KPqjwN4Q6v,All,Dribbling,total,David Vazquez
 2025,4wM4pewlMj,0.5168,1610.0,0.5168,1.0,0.030815403726708077,1.0,KPqjwN4Q6v,ST,Dribbling,total,Sal Olivas
 2025,eVq3yvnvMW,0.4749,1860.0,0.4749,2.0,0.024510967741935487,2.0,KPqjwN4Q6v,ST,Dribbling,total,Edward Davis
-2025,xW5pyAVYqg,-0.1743,1544.0,-0.1743,3.0,-0.010837305699481867,3.0,KPqjwN4Q6v,ST,Dribbling,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,-0.1743,1544.0,-0.1743,3.0,-0.010837305699481867,3.0,KPqjwN4Q6v,ST,Dribbling,total,Stas Korzeniowski
 2025,Oa5w0DPWq1,1.3077,1934.0,1.3077,1.0,0.06491168562564634,1.0,KPqjwN4Q6v,FB,Dribbling,total,Giovanny Sequera
 2025,NPqxAzdkQ9,0.1312,1344.0,0.1312,2.0,0.009371428571428572,2.0,KPqjwN4Q6v,FB,Dribbling,total,Jordan Griffin
 2025,7vQ7B9nEqD,0.1082,1830.0,0.1082,3.0,0.005676065573770492,3.0,KPqjwN4Q6v,FB,Dribbling,total,Isaiah LeFlore
@@ -49388,7 +49388,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,9YqdoEb75v,-0.5771,2796.0,-0.5771,3.0,-0.01981459227467811,3.0,KPqjwN4Q6v,CM,Dribbling,total,Nicholas Pariano
 2025,wvq9jvANQW,0.6677,1759.0,0.6677,1.0,0.03644070494599204,2.0,KPqjwN4Q6v,All,Fouling,total,Markus Anderson
 2025,aDQ0lp9pQE,0.5944,1316.0,0.5944,2.0,0.04336048632218845,1.0,KPqjwN4Q6v,All,Fouling,total,David Vazquez
-2025,xW5pyAVYqg,0.4499,1544.0,0.4499,3.0,0.027973056994818654,3.0,KPqjwN4Q6v,All,Fouling,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.4499,1544.0,0.4499,3.0,0.027973056994818654,3.0,KPqjwN4Q6v,All,Fouling,total,Stas Korzeniowski
 2025,gOMnYwGJQw,0.2753,1617.0,0.2753,4.0,0.0163443413729128,4.0,KPqjwN4Q6v,All,Fouling,total,Kellan LeBlanc
 2025,4wM4pewlMj,0.1186,1610.0,0.1186,5.0,0.007071801242236025,5.0,KPqjwN4Q6v,All,Fouling,total,Sal Olivas
 2025,eVq3yvnvMW,0.0711,1860.0,0.0711,6.0,0.0036696774193548387,7.0,KPqjwN4Q6v,All,Fouling,total,Edward Davis
@@ -49396,7 +49396,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,jYQJgEJdMG,0.0592,1032.0,0.0592,8.0,0.005506976744186046,6.0,KPqjwN4Q6v,All,Fouling,total,Cavan Sullivan
 2025,xW5pw0L6Mg,0.0555,1714.0,0.0555,9.0,0.0031085180863477248,8.0,KPqjwN4Q6v,All,Fouling,total,Christopher Olney Jr.
 2025,NPqxAzdkQ9,-0.0074,1344.0,-0.0074,10.0,-0.0005285714285714286,10.0,KPqjwN4Q6v,All,Fouling,total,Jordan Griffin
-2025,xW5pyAVYqg,0.4499,1544.0,0.4499,1.0,0.027973056994818654,1.0,KPqjwN4Q6v,ST,Fouling,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.4499,1544.0,0.4499,1.0,0.027973056994818654,1.0,KPqjwN4Q6v,ST,Fouling,total,Stas Korzeniowski
 2025,4wM4pewlMj,0.1186,1610.0,0.1186,2.0,0.007071801242236025,2.0,KPqjwN4Q6v,ST,Fouling,total,Sal Olivas
 2025,eVq3yvnvMW,0.0711,1860.0,0.0711,3.0,0.0036696774193548387,3.0,KPqjwN4Q6v,ST,Fouling,total,Edward Davis
 2025,NPqxAzdkQ9,-0.0074,1344.0,-0.0074,1.0,-0.0005285714285714286,1.0,KPqjwN4Q6v,FB,Fouling,total,Jordan Griffin
@@ -49423,7 +49423,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,NPqxAzdkQ9,0.7499,1344.0,0.7499,9.0,0.05356428571428571,10.0,KPqjwN4Q6v,All,Interrupting,total,Jordan Griffin
 2025,a35rRoOb5L,0.7346,1419.0,0.7346,10.0,0.04969809725158563,11.0,KPqjwN4Q6v,All,Interrupting,total,Óscar Benítez
 2025,eVq3yvnvMW,1.0392,1860.0,1.0392,1.0,0.053636129032258055,1.0,KPqjwN4Q6v,ST,Interrupting,total,Edward Davis
-2025,xW5pyAVYqg,0.6655,1544.0,0.6655,2.0,0.04137823834196891,2.0,KPqjwN4Q6v,ST,Interrupting,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,0.6655,1544.0,0.6655,2.0,0.04137823834196891,2.0,KPqjwN4Q6v,ST,Interrupting,total,Stas Korzeniowski
 2025,4wM4pewlMj,0.2416,1610.0,0.2416,3.0,0.014405962732919254,3.0,KPqjwN4Q6v,ST,Interrupting,total,Sal Olivas
 2025,7vQ7B9nEqD,1.3752,1830.0,1.3752,1.0,0.0721416393442623,1.0,KPqjwN4Q6v,FB,Interrupting,total,Isaiah LeFlore
 2025,Oa5w0DPWq1,0.9665,1934.0,0.9665,2.0,0.0479751809720786,4.0,KPqjwN4Q6v,FB,Interrupting,total,Giovanny Sequera
@@ -49449,7 +49449,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,NPqxAzdkQ9,0.9661,1344.0,0.9661,9.0,0.06900714285714285,6.0,KPqjwN4Q6v,All,Passing,total,Jordan Griffin
 2025,2lqR7AmWQr,0.5418,872.0,0.5418,10.0,0.059647706422018346,9.0,KPqjwN4Q6v,All,Passing,total,Gavin Wetzel
 2025,eVq3yvnvMW,-0.7537,1860.0,-0.7537,1.0,-0.03890064516129032,1.0,KPqjwN4Q6v,ST,Passing,total,Edward Davis
-2025,xW5pyAVYqg,-0.7742,1544.0,-0.7742,2.0,-0.04813678756476684,2.0,KPqjwN4Q6v,ST,Passing,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,-0.7742,1544.0,-0.7742,2.0,-0.04813678756476684,2.0,KPqjwN4Q6v,ST,Passing,total,Stas Korzeniowski
 2025,4wM4pewlMj,-1.2775,1610.0,-1.2775,3.0,-0.07617391304347827,3.0,KPqjwN4Q6v,ST,Passing,total,Sal Olivas
 2025,7vQ7B9nEqD,1.6583,1830.0,1.6583,1.0,0.08699278688524589,1.0,KPqjwN4Q6v,FB,Passing,total,Isaiah LeFlore
 2025,Oa5w0DPWq1,1.2607,1934.0,1.2607,2.0,0.06257869700103412,3.0,KPqjwN4Q6v,FB,Passing,total,Giovanny Sequera
@@ -49468,7 +49468,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,OlMlelGP5L,0.2589,893.0,0.2589,2.0,0.027832474804031358,2.0,KPqjwN4Q6v,GK,Passing,total,Pierce Holbrook
 2025,4wM4pewlMj,5.4613,1610.0,5.4613,1.0,0.3256427329192546,1.0,KPqjwN4Q6v,All,Receiving,total,Sal Olivas
 2025,eVq3yvnvMW,4.3602,1860.0,4.3602,2.0,0.2250425806451613,3.0,KPqjwN4Q6v,All,Receiving,total,Edward Davis
-2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,All,Receiving,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,All,Receiving,total,Stas Korzeniowski
 2025,wvq9jvANQW,2.875,1759.0,2.875,4.0,0.15690733371233656,4.0,KPqjwN4Q6v,All,Receiving,total,Markus Anderson
 2025,gOMnYwGJQw,1.5237,1617.0,1.5237,5.0,0.09046085343228201,6.0,KPqjwN4Q6v,All,Receiving,total,Kellan LeBlanc
 2025,jYQJgEJdMG,1.3202,1032.0,1.3202,6.0,0.1228093023255814,5.0,KPqjwN4Q6v,All,Receiving,total,Cavan Sullivan
@@ -49478,7 +49478,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,9vQ2N4m1QK,0.6984,2818.0,0.6984,10.0,0.023792193044712563,13.0,KPqjwN4Q6v,All,Receiving,total,Rafael Uzcátegui
 2025,4wM4pewlMj,5.4613,1610.0,5.4613,1.0,0.3256427329192546,1.0,KPqjwN4Q6v,ST,Receiving,total,Sal Olivas
 2025,eVq3yvnvMW,4.3602,1860.0,4.3602,2.0,0.2250425806451613,3.0,KPqjwN4Q6v,ST,Receiving,total,Edward Davis
-2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,ST,Receiving,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,3.7576,1544.0,3.7576,3.0,0.23363316062176165,2.0,KPqjwN4Q6v,ST,Receiving,total,Stas Korzeniowski
 2025,Oa5w0DPWq1,0.5178,1934.0,0.5178,1.0,0.02570258531540848,1.0,KPqjwN4Q6v,FB,Receiving,total,Giovanny Sequera
 2025,7vQ7B9nEqD,0.2669,1830.0,0.2669,2.0,0.014001311475409837,2.0,KPqjwN4Q6v,FB,Receiving,total,Isaiah LeFlore
 2025,NPqxAzdkQ9,0.1716,1344.0,0.1716,3.0,0.012257142857142859,3.0,KPqjwN4Q6v,FB,Receiving,total,Jordan Griffin
@@ -49494,7 +49494,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,aDQ0lp9pQE,0.4723,1316.0,0.4723,3.0,0.03445349544072948,1.0,KPqjwN4Q6v,CM,Receiving,total,David Vazquez
 2025,wvq9jvANQW,1.8693,1759.0,1.8693,1.0,0.10201978396816373,2.0,KPqjwN4Q6v,All,Shooting,total,Markus Anderson
 2025,eVq3yvnvMW,1.8491,1860.0,1.8491,2.0,0.09543741935483871,5.0,KPqjwN4Q6v,All,Shooting,total,Edward Davis
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,3.0,0.10311917098445596,1.0,KPqjwN4Q6v,All,Shooting,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,3.0,0.10311917098445596,1.0,KPqjwN4Q6v,All,Shooting,total,Stas Korzeniowski
 2025,4wM4pewlMj,1.6136,1610.0,1.6136,4.0,0.09621465838509316,4.0,KPqjwN4Q6v,All,Shooting,total,Sal Olivas
 2025,gOMnYwGJQw,1.0763,1617.0,1.0763,5.0,0.06389907235621523,6.0,KPqjwN4Q6v,All,Shooting,total,Kellan LeBlanc
 2025,jYQJgEJdMG,1.0736,1032.0,1.0736,6.0,0.09986976744186048,3.0,KPqjwN4Q6v,All,Shooting,total,Cavan Sullivan
@@ -49503,7 +49503,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,xW5pw0L6Mg,0.6369,1714.0,0.6369,9.0,0.03567234539089848,8.0,KPqjwN4Q6v,All,Shooting,total,Christopher Olney Jr.
 2025,aDQ0lp9pQE,0.5346,1316.0,0.5346,10.0,0.03899817629179331,7.0,KPqjwN4Q6v,All,Shooting,total,David Vazquez
 2025,eVq3yvnvMW,1.8491,1860.0,1.8491,1.0,0.09543741935483871,3.0,KPqjwN4Q6v,ST,Shooting,total,Edward Davis
-2025,xW5pyAVYqg,1.6585,1544.0,1.6585,2.0,0.10311917098445596,1.0,KPqjwN4Q6v,ST,Shooting,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,1.6585,1544.0,1.6585,2.0,0.10311917098445596,1.0,KPqjwN4Q6v,ST,Shooting,total,Stas Korzeniowski
 2025,4wM4pewlMj,1.6136,1610.0,1.6136,3.0,0.09621465838509316,2.0,KPqjwN4Q6v,ST,Shooting,total,Sal Olivas
 2025,Oa5w0DPWq1,0.4879,1934.0,0.4879,1.0,0.024218407445708377,1.0,KPqjwN4Q6v,FB,Shooting,total,Giovanny Sequera
 2025,NPqxAzdkQ9,0.2258,1344.0,0.2258,2.0,0.01612857142857143,2.0,KPqjwN4Q6v,FB,Shooting,total,Jordan Griffin
@@ -49540,7 +49540,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,OlMlelGP5L,0.0359,893.0,0.0359,2.0,0.003859350503919373,2.0,KPqjwN4Q6v,GK,Sweeping,total,Pierce Holbrook
 2025,eVq3yvnvMW,7.040799999999999,1860.0,7.040799999999999,1.0,0.36339612903225804,2.0,KPqjwN4Q6v,ST,All,total,Edward Davis
 2025,4wM4pewlMj,6.6743999999999994,1610.0,6.6743999999999994,2.0,0.3979766459627329,1.0,KPqjwN4Q6v,ST,All,total,Sal Olivas
-2025,xW5pyAVYqg,5.583,1544.0,5.583,3.0,0.34712953367875654,3.0,KPqjwN4Q6v,ST,All,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,5.583,1544.0,5.583,3.0,0.34712953367875654,3.0,KPqjwN4Q6v,ST,All,total,Stas Korzeniowski
 2025,Oa5w0DPWq1,4.5145,1934.0,4.5145,1.0,0.22409100310237848,1.0,KPqjwN4Q6v,FB,All,total,Giovanny Sequera
 2025,7vQ7B9nEqD,3.5956,1830.0,3.5956,2.0,0.1886216393442623,2.0,KPqjwN4Q6v,FB,All,total,Isaiah LeFlore
 2025,NPqxAzdkQ9,2.2372,1344.0,2.2372,3.0,0.15980000000000003,3.0,KPqjwN4Q6v,FB,All,total,Jordan Griffin
@@ -49560,7 +49560,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2025,eVq3yvnvMW,7.040799999999999,1860.0,7.040799999999999,2.0,0.36339612903225804,4.0,KPqjwN4Q6v,All,All,total,Edward Davis
 2025,4wM4pewlMj,6.6743999999999994,1610.0,6.6743999999999994,3.0,0.3979766459627329,3.0,KPqjwN4Q6v,All,All,total,Sal Olivas
 2025,9YqdoEb75v,6.3444,2796.0,6.3444,4.0,0.2178334763948498,11.0,KPqjwN4Q6v,All,All,total,Nicholas Pariano
-2025,xW5pyAVYqg,5.583,1544.0,5.583,5.0,0.34712953367875654,5.0,KPqjwN4Q6v,All,All,total,Stas Kornzeniowski
+2025,xW5pyAVYqg,5.583,1544.0,5.583,5.0,0.34712953367875654,5.0,KPqjwN4Q6v,All,All,total,Stas Korzeniowski
 2025,a35rBgow5L,5.1164000000000005,2040.0,5.1164000000000005,6.0,0.24077176470588238,7.0,KPqjwN4Q6v,All,All,total,Neil Pierre
 2025,jYQJgEJdMG,5.039,1032.0,5.039,7.0,0.4687441860465116,1.0,KPqjwN4Q6v,All,All,total,Cavan Sullivan
 2025,9vQ2N4m1QK,4.7475000000000005,2818.0,4.7475000000000005,8.0,0.16173172462739532,13.0,KPqjwN4Q6v,All,All,total,Rafael Uzcátegui
@@ -55638,7 +55638,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,raMye6PJMd,2.3283,1090.0,2.3283,9.0,0.20506128440366972,5.0,0Oq6Yad56D,All,All,total,Prince Forfor
 2026,9vQ243dL5K,2.1992000000000003,2209.0,2.1992000000000003,10.0,0.0955741059302852,13.0,0Oq6Yad56D,All,All,total,Nicolas Rincon
 2026,gOMnYwGJQw,0.9281,2083.0,0.9281,1.0,0.04277369179068651,3.0,KPqjwN4Q6v,All,Dribbling,total,Kellan LeBlanc
-2026,xW5pyAVYqg,0.8747,769.0,0.8747,2.0,0.10919531859557868,1.0,KPqjwN4Q6v,All,Dribbling,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.8747,769.0,0.8747,2.0,0.10919531859557868,1.0,KPqjwN4Q6v,All,Dribbling,total,Stas Korzeniowski
 2026,eVq3yvnvMW,0.7124,1034.0,0.7124,3.0,0.06614158607350097,2.0,KPqjwN4Q6v,All,Dribbling,total,Edward Davis
 2026,Oa5w0DPWq1,0.4472,1825.0,0.4472,4.0,0.02352394520547945,4.0,KPqjwN4Q6v,All,Dribbling,total,Giovanny Sequera
 2026,OlMlkkvPQL,0.2123,1528.0,0.2123,5.0,0.013338219895287958,6.0,KPqjwN4Q6v,All,Dribbling,total,Malik Jakupovic
@@ -55647,7 +55647,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,NWMWopneMl,0.0697,1177.0,0.0697,8.0,0.005684961767204758,7.0,KPqjwN4Q6v,All,Dribbling,total,Kaiden Moore
 2026,a35rRoOb5L,-0.0033,2077.0,-0.0033,9.0,-0.00015252768415984592,9.0,KPqjwN4Q6v,All,Dribbling,total,Óscar Benítez
 2026,9vQ2N4m1QK,-0.0504,2218.0,-0.0504,10.0,-0.002181424706943192,10.0,KPqjwN4Q6v,All,Dribbling,total,Rafael Uzcátegui
-2026,xW5pyAVYqg,0.8747,769.0,0.8747,1.0,0.10919531859557868,1.0,KPqjwN4Q6v,ST,Dribbling,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.8747,769.0,0.8747,1.0,0.10919531859557868,1.0,KPqjwN4Q6v,ST,Dribbling,total,Stas Korzeniowski
 2026,eVq3yvnvMW,0.7124,1034.0,0.7124,2.0,0.06614158607350097,2.0,KPqjwN4Q6v,ST,Dribbling,total,Edward Davis
 2026,OlMlkkvPQL,0.2123,1528.0,0.2123,3.0,0.013338219895287958,4.0,KPqjwN4Q6v,ST,Dribbling,total,Malik Jakupovic
 2026,4wM4pewlMj,0.1642,799.0,0.1642,4.0,0.019728660826032543,3.0,KPqjwN4Q6v,ST,Dribbling,total,Sal Olivas
@@ -55662,7 +55662,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,a35rRoOb5L,-0.0033,2077.0,-0.0033,1.0,-0.00015252768415984592,1.0,KPqjwN4Q6v,CM,Dribbling,total,Óscar Benítez
 2026,wvq9BBz7QW,-0.1021,1014.0,-0.1021,2.0,-0.009666272189349113,2.0,KPqjwN4Q6v,CM,Dribbling,total,Isaiah Mendoza
 2026,7VqG3AEeqv,-0.3222,2270.0,-0.3222,3.0,-0.013626079295154183,3.0,KPqjwN4Q6v,CM,Dribbling,total,Matheus De Paula
-2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,All,Fouling,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,All,Fouling,total,Stas Korzeniowski
 2026,Oa5w0DPWq1,0.1919,1825.0,0.1919,2.0,0.010094465753424658,2.0,KPqjwN4Q6v,All,Fouling,total,Giovanny Sequera
 2026,gOMnYwGJQw,0.1288,2083.0,0.1288,3.0,0.005936053768602976,4.0,KPqjwN4Q6v,All,Fouling,total,Kellan LeBlanc
 2026,4wM4pewlMj,0.0824,799.0,0.0824,4.0,0.009900375469336671,3.0,KPqjwN4Q6v,All,Fouling,total,Sal Olivas
@@ -55672,7 +55672,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,XVqKbr3K50,0.0178,864.0,0.0178,8.0,0.001977777777777778,8.0,KPqjwN4Q6v,All,Fouling,total,Theo Reed
 2026,OlMlkkvPQL,0.0064,1528.0,0.0064,9.0,0.0004020942408376964,9.0,KPqjwN4Q6v,All,Fouling,total,Malik Jakupovic
 2026,NWMWopneMl,-0.074,1177.0,-0.074,10.0,-0.006035683942225998,12.0,KPqjwN4Q6v,All,Fouling,total,Kaiden Moore
-2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,ST,Fouling,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.2272,769.0,0.2272,1.0,0.028363068920676204,1.0,KPqjwN4Q6v,ST,Fouling,total,Stas Korzeniowski
 2026,4wM4pewlMj,0.0824,799.0,0.0824,2.0,0.009900375469336671,2.0,KPqjwN4Q6v,ST,Fouling,total,Sal Olivas
 2026,eVq3yvnvMW,0.0325,1034.0,0.0325,3.0,0.0030174081237911024,3.0,KPqjwN4Q6v,ST,Fouling,total,Edward Davis
 2026,XVqKbr3K50,0.0178,864.0,0.0178,4.0,0.001977777777777778,4.0,KPqjwN4Q6v,ST,Fouling,total,Theo Reed
@@ -55700,7 +55700,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,OlMlkkvPQL,0.8992,1528.0,0.8992,1.0,0.05649424083769634,1.0,KPqjwN4Q6v,ST,Interrupting,total,Malik Jakupovic
 2026,eVq3yvnvMW,0.3305,1034.0,0.3305,2.0,0.030684719535783368,2.0,KPqjwN4Q6v,ST,Interrupting,total,Edward Davis
 2026,XVqKbr3K50,0.261,864.0,0.261,3.0,0.029,3.0,KPqjwN4Q6v,ST,Interrupting,total,Theo Reed
-2026,xW5pyAVYqg,0.1975,769.0,0.1975,4.0,0.024655396618985696,4.0,KPqjwN4Q6v,ST,Interrupting,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.1975,769.0,0.1975,4.0,0.024655396618985696,4.0,KPqjwN4Q6v,ST,Interrupting,total,Stas Korzeniowski
 2026,4wM4pewlMj,0.1015,799.0,0.1015,5.0,0.012195244055068836,5.0,KPqjwN4Q6v,ST,Interrupting,total,Sal Olivas
 2026,Oa5w0DPWq1,0.7869,1825.0,0.7869,1.0,0.04139309589041096,1.0,KPqjwN4Q6v,FB,Interrupting,total,Giovanny Sequera
 2026,NPqxAzdkQ9,0.6396,2195.0,0.6396,2.0,0.027973394077448744,2.0,KPqjwN4Q6v,FB,Interrupting,total,Jordan Griffin
@@ -55722,7 +55722,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,Oa5w0DPWq1,0.3699,1825.0,0.3699,8.0,0.019457753424657536,8.0,KPqjwN4Q6v,All,Passing,total,Giovanny Sequera
 2026,a35rRoOb5L,0.2986,2077.0,0.2986,9.0,0.013801444390948481,9.0,KPqjwN4Q6v,All,Passing,total,Óscar Benítez
 2026,wvq9BBz7QW,-0.1909,1014.0,-0.1909,10.0,-0.01807337278106509,10.0,KPqjwN4Q6v,All,Passing,total,Isaiah Mendoza
-2026,xW5pyAVYqg,-0.397,769.0,-0.397,1.0,-0.049560468140442134,3.0,KPqjwN4Q6v,ST,Passing,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,-0.397,769.0,-0.397,1.0,-0.049560468140442134,3.0,KPqjwN4Q6v,ST,Passing,total,Stas Korzeniowski
 2026,eVq3yvnvMW,-0.4019,1034.0,-0.4019,2.0,-0.0373137330754352,1.0,KPqjwN4Q6v,ST,Passing,total,Edward Davis
 2026,4wM4pewlMj,-0.488,799.0,-0.488,3.0,-0.05863329161451815,4.0,KPqjwN4Q6v,ST,Passing,total,Sal Olivas
 2026,XVqKbr3K50,-0.6289,864.0,-0.6289,4.0,-0.06987777777777777,5.0,KPqjwN4Q6v,ST,Passing,total,Theo Reed
@@ -55741,7 +55741,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,XVqKbr3K50,1.9815,864.0,1.9815,1.0,0.22016666666666665,1.0,KPqjwN4Q6v,All,Receiving,total,Theo Reed
 2026,OlMlkkvPQL,1.7357,1528.0,1.7357,2.0,0.10904921465968588,4.0,KPqjwN4Q6v,All,Receiving,total,Malik Jakupovic
 2026,gOMnYwGJQw,1.5525,2083.0,1.5525,3.0,0.07155064810369659,6.0,KPqjwN4Q6v,All,Receiving,total,Kellan LeBlanc
-2026,xW5pyAVYqg,1.5079,769.0,1.5079,4.0,0.18824239271781534,2.0,KPqjwN4Q6v,All,Receiving,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,1.5079,769.0,1.5079,4.0,0.18824239271781534,2.0,KPqjwN4Q6v,All,Receiving,total,Stas Korzeniowski
 2026,eVq3yvnvMW,1.4964,1034.0,1.4964,5.0,0.13893075435203095,3.0,KPqjwN4Q6v,All,Receiving,total,Edward Davis
 2026,9vQ2N4m1QK,0.9907,2218.0,0.9907,6.0,0.04287971145175835,7.0,KPqjwN4Q6v,All,Receiving,total,Rafael Uzcátegui
 2026,4wM4pewlMj,0.8177,799.0,0.8177,7.0,0.0982468085106383,5.0,KPqjwN4Q6v,All,Receiving,total,Sal Olivas
@@ -55750,7 +55750,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,7VqG3AEeqv,0.4451,2270.0,0.4451,10.0,0.018823612334801763,10.0,KPqjwN4Q6v,All,Receiving,total,Matheus De Paula
 2026,XVqKbr3K50,1.9815,864.0,1.9815,1.0,0.22016666666666665,1.0,KPqjwN4Q6v,ST,Receiving,total,Theo Reed
 2026,OlMlkkvPQL,1.7357,1528.0,1.7357,2.0,0.10904921465968588,4.0,KPqjwN4Q6v,ST,Receiving,total,Malik Jakupovic
-2026,xW5pyAVYqg,1.5079,769.0,1.5079,3.0,0.18824239271781534,2.0,KPqjwN4Q6v,ST,Receiving,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,1.5079,769.0,1.5079,3.0,0.18824239271781534,2.0,KPqjwN4Q6v,ST,Receiving,total,Stas Korzeniowski
 2026,eVq3yvnvMW,1.4964,1034.0,1.4964,4.0,0.13893075435203095,3.0,KPqjwN4Q6v,ST,Receiving,total,Edward Davis
 2026,4wM4pewlMj,0.8177,799.0,0.8177,5.0,0.0982468085106383,5.0,KPqjwN4Q6v,ST,Receiving,total,Sal Olivas
 2026,Oa5w0DPWq1,0.313,1825.0,0.313,1.0,0.016464657534246575,1.0,KPqjwN4Q6v,FB,Receiving,total,Giovanny Sequera
@@ -55765,7 +55765,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,wvq9BBz7QW,0.0461,1014.0,0.0461,3.0,0.004364497041420118,3.0,KPqjwN4Q6v,CM,Receiving,total,Isaiah Mendoza
 2026,gOMnYwGJQw,1.0923,2083.0,1.0923,1.0,0.050341238598175714,5.0,KPqjwN4Q6v,All,Shooting,total,Kellan LeBlanc
 2026,eVq3yvnvMW,1.0154,1034.0,1.0154,2.0,0.09427311411992263,2.0,KPqjwN4Q6v,All,Shooting,total,Edward Davis
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,3.0,0.12313966189856958,1.0,KPqjwN4Q6v,All,Shooting,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,3.0,0.12313966189856958,1.0,KPqjwN4Q6v,All,Shooting,total,Stas Korzeniowski
 2026,OlMlkkvPQL,0.8708,1528.0,0.8708,4.0,0.05470994764397906,4.0,KPqjwN4Q6v,All,Shooting,total,Malik Jakupovic
 2026,XVqKbr3K50,0.7952,864.0,0.7952,5.0,0.08835555555555556,3.0,KPqjwN4Q6v,All,Shooting,total,Theo Reed
 2026,7VqG3AEeqv,0.3129,2270.0,0.3129,6.0,0.013232775330396476,8.0,KPqjwN4Q6v,All,Shooting,total,Matheus De Paula
@@ -55774,7 +55774,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,9vQ2N4m1QK,0.2486,2218.0,0.2486,9.0,0.010759963931469793,9.0,KPqjwN4Q6v,All,Shooting,total,Rafael Uzcátegui
 2026,Oa5w0DPWq1,0.1988,1825.0,0.1988,10.0,0.010457424657534247,10.0,KPqjwN4Q6v,All,Shooting,total,Giovanny Sequera
 2026,eVq3yvnvMW,1.0154,1034.0,1.0154,1.0,0.09427311411992263,2.0,KPqjwN4Q6v,ST,Shooting,total,Edward Davis
-2026,xW5pyAVYqg,0.9864,769.0,0.9864,2.0,0.12313966189856958,1.0,KPqjwN4Q6v,ST,Shooting,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,0.9864,769.0,0.9864,2.0,0.12313966189856958,1.0,KPqjwN4Q6v,ST,Shooting,total,Stas Korzeniowski
 2026,OlMlkkvPQL,0.8708,1528.0,0.8708,3.0,0.05470994764397906,4.0,KPqjwN4Q6v,ST,Shooting,total,Malik Jakupovic
 2026,XVqKbr3K50,0.7952,864.0,0.7952,4.0,0.08835555555555556,3.0,KPqjwN4Q6v,ST,Shooting,total,Theo Reed
 2026,4wM4pewlMj,0.2487,799.0,0.2487,5.0,0.029881351689612014,5.0,KPqjwN4Q6v,ST,Shooting,total,Sal Olivas
@@ -55798,7 +55798,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,OlMlelGP5L,3.9407,1628.0,3.9407,1.0,0.23237542997542998,1.0,KPqjwN4Q6v,GK,Shotstopping,total,Pierce Holbrook
 2026,OlMlelGP5L,-0.5965,1628.0,-0.5965,1.0,-0.035174447174447177,1.0,KPqjwN4Q6v,All,Sweeping,total,Pierce Holbrook
 2026,OlMlelGP5L,-0.5965,1628.0,-0.5965,1.0,-0.035174447174447177,1.0,KPqjwN4Q6v,GK,Sweeping,total,Pierce Holbrook
-2026,xW5pyAVYqg,3.3967,769.0,3.3967,1.0,0.4240353706111834,1.0,KPqjwN4Q6v,ST,All,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,3.3967,769.0,3.3967,1.0,0.4240353706111834,1.0,KPqjwN4Q6v,ST,All,total,Stas Korzeniowski
 2026,eVq3yvnvMW,3.1853000000000002,1034.0,3.1853000000000002,2.0,0.29573384912959383,2.0,KPqjwN4Q6v,ST,All,total,Edward Davis
 2026,OlMlkkvPQL,3.0189,1528.0,3.0189,3.0,0.18966910994764397,4.0,KPqjwN4Q6v,ST,All,total,Malik Jakupovic
 2026,XVqKbr3K50,2.0667,864.0,2.0667,4.0,0.22963333333333333,3.0,KPqjwN4Q6v,ST,All,total,Theo Reed
@@ -55816,7 +55816,7 @@ season_name,player_id,data.goals_added_raw,minutes_played,total,total_rank,p96,p
 2026,OlMlelGP5L,4.2592,1628.0,4.2592,1.0,0.25115675675675675,1.0,KPqjwN4Q6v,GK,All,total,Pierce Holbrook
 2026,gOMnYwGJQw,3.8979000000000004,2083.0,3.8979000000000004,1.0,0.1796439750360058,5.0,KPqjwN4Q6v,All,All,total,Kellan LeBlanc
 2026,9vQ2N4m1QK,3.8360000000000003,2218.0,3.8360000000000003,2.0,0.1660306582506763,6.0,KPqjwN4Q6v,All,All,total,Rafael Uzcátegui
-2026,xW5pyAVYqg,3.3967,769.0,3.3967,3.0,0.4240353706111834,1.0,KPqjwN4Q6v,All,All,total,Stas Kornzeniowski
+2026,xW5pyAVYqg,3.3967,769.0,3.3967,3.0,0.4240353706111834,1.0,KPqjwN4Q6v,All,All,total,Stas Korzeniowski
 2026,eVq3yvnvMW,3.1853000000000002,1034.0,3.1853000000000002,4.0,0.29573384912959383,2.0,KPqjwN4Q6v,All,All,total,Edward Davis
 2026,OlMlkkvPQL,3.0189,1528.0,3.0189,5.0,0.18966910994764397,4.0,KPqjwN4Q6v,All,All,total,Malik Jakupovic
 2026,ljqELX2N5x,2.9421,2055.0,2.9421,6.0,0.13744116788321167,7.0,KPqjwN4Q6v,All,All,total,Finn Sundstrom
